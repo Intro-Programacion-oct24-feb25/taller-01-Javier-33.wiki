@@ -22,6 +22,11 @@ Nos saldrá el siguiente menú.
 Un vez encontremos la carpeta Java with ANT, nos dirijiremos a Java Aplication, lo seleccionamos, y aplastamos Next.
 ![image](https://github.com/user-attachments/assets/3c47156e-b26d-4059-a79a-e70bae0c9d9a)
 
+## 5. Quinto paso
+
+![image](https://github.com/user-attachments/assets/46897f5c-02fc-486e-ac37-1ba265426297)
+
+
 
 
 
