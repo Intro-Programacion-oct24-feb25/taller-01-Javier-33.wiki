@@ -25,6 +25,8 @@ Un vez encontremos la carpeta **Java with ANT**, nos dirigiremos a **Java Aplica
 ## 5. Quinto paso
 En el menu, le podemos poner el nombre a su gusto y presionaremos Finish
 ![image](https://github.com/user-attachments/assets/46897f5c-02fc-486e-ac37-1ba265426297)
+![image](https://github.com/user-attachments/assets/639abe1a-20ca-4e9f-b570-8bb4f3354f27)
+
 
 
 
