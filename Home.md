@@ -19,6 +19,7 @@ Nos saldrá el siguiente menú.
 ![image](https://github.com/user-attachments/assets/9c360b17-7c23-4caf-85b0-de43e4da09a5)
 
 ## 5. Quinto paso
+Un vez encontremos la carpeta Java with ANT, nos dirijiremos a Java Aplication, lo seleccionamos, y 
 
 
 
