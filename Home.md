@@ -19,11 +19,11 @@ Nos saldrá el siguiente menú.
 ![image](https://github.com/user-attachments/assets/9c360b17-7c23-4caf-85b0-de43e4da09a5)
 
 ## 5. Quinto paso
-Un vez encontremos la carpeta Java with ANT, nos dirijiremos a Java Aplication, lo seleccionamos, y aplastamos Next.
+Un vez encontremos la carpeta **Java with ANT**, nos dirigiremos a **Java Aplication**, lo seleccionamos, y aplastamos Next.
 ![image](https://github.com/user-attachments/assets/3c47156e-b26d-4059-a79a-e70bae0c9d9a)
 
 ## 5. Quinto paso
-
+En el menu, le podemos poner el nombre a su gusto y presionaremos Finish
 ![image](https://github.com/user-attachments/assets/46897f5c-02fc-486e-ac37-1ba265426297)
 
 
