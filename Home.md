@@ -22,9 +22,21 @@ Nos saldrá el siguiente menú.
 Un vez encontremos la carpeta **Java with ANT**, nos dirigiremos a **Java Aplication**, lo seleccionamos, y aplastamos Next.
 ![image](https://github.com/user-attachments/assets/3c47156e-b26d-4059-a79a-e70bae0c9d9a)
 
-## 5. Quinto paso
-En el menu, le podemos poner el nombre a su gusto y presionaremos **Finish**.
+## 6. Sexto paso
+En el menú, le podemos poner el nombre a su gusto y presionaremos **Finish**.
 ![image](https://github.com/user-attachments/assets/639abe1a-20ca-4e9f-b570-8bb4f3354f27)
+
+## 7. Séptimo paso
+Ya abierto el programa escribimos el siguiente código.
+![image](https://github.com/user-attachments/assets/4d1ca7b0-b763-487d-b0ba-eb6065f9d64d)
+
+## 8. Octavo paso
+Ejecutamos con F6
+![image](https://github.com/user-attachments/assets/790cb65f-ff34-4786-9b54-96de3cd3d9f1)
+
+## 9. Noveno paso
+Listo.
+
 
 
 
