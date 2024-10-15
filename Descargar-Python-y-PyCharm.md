@@ -1,4 +1,4 @@
-# Instalacion
+# Instalación PyCharm.
 
 ### 1. Abrimos tu navegador de confianza.
 
@@ -37,6 +37,31 @@
 ### 11. Instalación completada.
 
 ![imagen](https://github.com/user-attachments/assets/6271b902-a832-4034-b074-9e5f3c3c7cc6)
+
+# Instalación Python.
+
+### 12. Buscamos Python en el buscador de tu navegador.
+
+![imagen](https://github.com/user-attachments/assets/2989a5ac-e5f6-40fe-a95c-c970b4bc965a)
+
+### 13. Seleccionamos "All Releases"
+
+![imagen](https://github.com/user-attachments/assets/b7d55aa4-b510-44ae-9ff2-36ad8b55575a)
+
+### 14. Instalamos la version 3.13.0
+
+![imagen](https://github.com/user-attachments/assets/1f4010d0-36cb-424e-9af5-42f1c8ec799b)
+
+### 15. Seleccionamos "Install now".
+
+![imagen](https://github.com/user-attachments/assets/90a04dbe-9508-40a3-9a24-15cd13bf07c2)
+
+### 16. Instalacion completada!!
+
+![imagen](https://github.com/user-attachments/assets/558130ac-0356-4f09-a3bf-927d5fdec03e)
+
+
+
 
 
 
